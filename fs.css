@@ -1,0 +1,31 @@
+.fd
+{
+    width: 50%;
+}
+.gf
+{
+    padding-left: 30%;
+}
+.fg
+{
+    padding-left: 40%;
+    width: 200px;
+    height: 100px;
+}
+.table
+{
+    padding-left :70px;
+}
+.ds 
+{
+        background-image: url(logo/logo.jpg);
+    background-size: cover;
+}
+.sd
+{
+    width: 30px;
+}
+.sg 
+{
+ color: rgb(255, 215, 0);
+}
